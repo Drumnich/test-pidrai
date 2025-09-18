@@ -1,0 +1,97 @@
+project_id = "cvxmrgfimsollzuakrfi"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+port = 54324
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://digital-ai-mentor.lovable.app"]
+jwt_expiry = 3600
+jwt_secret = "super-secret-jwt-token-with-at-least-32-characters-long"
+enable_signup = true
+email_double_confirm_changes = true
+enable_manual_linking = false
+
+[auth.external.google]
+enabled = false
+client_id = ""
+secret = ""
+redirect_uri = ""
+
+[functions.ai-chat]
+verify_jwt = true
+
+[functions.ai-chat-stream]
+verify_jwt = true
+
+[functions.ai-orchestrator]
+verify_jwt = true
+
+[functions.chat]
+verify_jwt = true
+
+[functions.audio-proxy]
+verify_jwt = true
+
+[functions.store-audio]
+verify_jwt = true
+
+[functions.suno-generate]
+verify_jwt = true
+
+[functions.suno-status]
+verify_jwt = true
+
+[functions.suno-callback]
+verify_jwt = false
+
+[functions.optimize-prompt]
+verify_jwt = true
+
+[functions.pi-prompt-provider]
+verify_jwt = true
+
+[functions.inline-suggest]
+verify_jwt = true
+
+[functions.projects]
+verify_jwt = true
+
+[functions.codeAnalysis]
+verify_jwt = true
+
+[functions.generate-file]
+verify_jwt = true
+
+[functions.create-checkout]
+verify_jwt = true
+
+[functions.customer-portal]
+verify_jwt = true
+
+[functions.check-subscription]
+verify_jwt = true
+
+[functions.draft-upsert]
+verify_jwt = true
+
+[functions.chat-send]
+verify_jwt = true
+
+[functions.music-send]
+verify_jwt = true
+
+[functions.image-send]
+verify_jwt = true
+
+[functions.openai-assistant]
+verify_jwt = true
+
+[functions.admin-manage-subscription]
+verify_jwt = true
